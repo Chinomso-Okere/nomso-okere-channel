@@ -1,0 +1,43 @@
+# --- Video and audio: never in git (too large). Keep footage outside the repo. ---
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.m4v
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+footage/
+renders/
+raw/
+exports/
+
+# --- Large design/source files ---
+*.psd
+*.prproj
+*.drp
+
+# --- Secrets ---
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
+
+# --- Tool-local files ---
+.claude/skills
+.claude/settings.local.json
+CLAUDE.local.md
+.vscode/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+
+# --- OS clutter ---
+Thumbs.db
+desktop.ini
+.DS_Store

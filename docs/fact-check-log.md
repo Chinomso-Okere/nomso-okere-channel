@@ -1,0 +1,48 @@
+# Fact-Check Log
+
+Channel rule: **primary sources, zero hype** — this applies to our own planning too. Anything going on camera must be in the Verified section with a source, or re-checked first. Add new rows with the date checked.
+
+## Verified
+| Claim | Source | Checked |
+|---|---|---|
+| /teach turns its folder into a stateful teaching workspace; doesn't teach from model memory; one mission per workspace | https://www.aihero.dev/skills-teach | 5 Dec 2026 |
+| /teach known issues: no level test, no exit criteria, quiz position bias, fabrication risk, no scheduling | https://www.aihero.dev/skills-teach.md | 5 Dec 2026 |
+| EU AI Act Digital Omnibus adopted and in force; stand-alone high-risk (Art. 6(2), Annex III) from **2 Dec 2027**; embedded in products (Art. 6(1), Annex I) from **2 Aug 2028** | Orrick (Jul 2026); Lewis Silkin (Jul 2026); Anadolu Agency | 5 Dec 2026 |
+| Article 50 transparency: systems placed on the market before 2 Aug 2026 have until **2 Dec 2026** | Lewis Silkin, Jul 2026 | 5 Dec 2026 |
+| Herk Edit Kit exists: MIT, Mac/Windows/Linux, HyperFrames-based, ~2.5k stars (Nov 2026) | learnaiwithmariah.com guide; claudecodehq.com | 5 Dec 2026 |
+| video-use exists (browser-use/video-use); requires ElevenLabs API key | github.com/browser-use/video-use; claudekit.io | 5 Dec 2026 |
+| YouTube Partner Program from **1 Feb 2027**: 8,000 watch hours / 12 months or 20M Shorts views / 90 days (doubled). Current: 1,000 subs + 4,000 hrs or 10M Shorts views; 500 subs for fan funding | YouTube blog / support; No Film School; vidIQ | 5 Dec 2026 |
+| AI governance hiring steady in 2026, ~71 new US postings/week; 56% from companies with 10,000+ employees; professional services largest sector at 36% (US data) | Axial Search, Jul 2026 | 5 Dec 2026 |
+| >50% of organisations designing AI governance build on privacy programmes; >40% use existing privacy assessments for AI risk | IAPP–FTI report (via IAPP) | 5 Dec 2026 |
+| AI governance and model-risk skills hiring up 81% year over year (Fortune 500 data) | HR Dive / Draup | 5 Dec 2026 |
+| AIGP Body of Knowledge **v2.1**, effective **2 Feb 2026**, supersedes v2.0.1; four domains: I foundations of AI governance; II how laws, standards and frameworks apply to AI; III governing AI development; IV governing AI deployment and use | IAPP AIGP BoK v2.1 PDF | 6 Dec 2026 |
+| AIGP exam: 100 questions (85 scored, 15 unscored), multiple choice incl. scenario/multi-select; no prerequisites | IAPP candidate handbook / store; nhimg.org guide | 5 Dec 2026 |
+| AIGP exam fee: USD649 IAPP member / USD799 non-member; retake USD475 / USD625; must schedule and sit within one year of purchase. Non-members' first certification maintenance fee is included; USD250 per 2-year term after that | IAPP candidate handbook (westin.iapp.org); IAPP certification FAQs; IAPP store | 7 Dec 2026 |
+| IAPP refreshes AIGP exam forms / BoK annually in early February (3 Feb 2025; 2 Feb 2026) | IAPP Q1 2025 annual updates; BoK v2.1 PDF | 5 Dec 2026 |
+| UK Civil Service outside-interests guidance applies to all grades; Civil Service Code applies online and offline | gov.uk Cabinet Office guidance; GCS propriety guidance | 6 Dec 2026 |
+| DJI Mic Mini 2 launched Apr 2026: 2 TX + 1 RX + charging case £89; 1 TX + 1 Mobile RX + charging case £49 | RedShark News (Apr 2026); DPReview | 7 Dec 2026 |
+| Elgato Key Light Neo: £89.99 list on Elgato UK; seen at £79.99 (Argos) and lower on promotion; stand £34.99 | elgato.com/uk; Argos; PriceSpy | 7 Dec 2026 |
+| Blackmagic Camera for Android supports the Samsung Galaxy S23 Ultra | Newsshooter; Android Authority | 9 Dec 2026 |
+| Gemini CLI reads `GEMINI.md` by default; `context.fileName` in `.gemini/settings.json` can point it at `AGENTS.md`. Gemini CLI discovers workspace skills in `.gemini/skills/` or `.agents/skills/` (skills marked experimental) | geminicli.com docs | 11 Dec 2026 |
+| Claude Code (v2.1.277+, Sept 2026) reads `AGENTS.md` natively when no `CLAUDE.md` exists; if both exist it reads `CLAUDE.md` only, so `CLAUDE.md` imports it with `@AGENTS.md` | Claude Code memory docs (via eesel.ai, apidog summaries) | 11 Dec 2026 |
+| Antigravity loads `AGENTS.md` and `GEMINI.md` as always-on rules and discovers workspace skills in `.agents/skills/<name>/SKILL.md` | antigravity.google docs (rules, customization discovery) | 11 Dec 2026 |
+
+## Conflicting / unconfirmed
+- AIGP exam length: IAPP store/handbook say 2.75 hours; the 2026 IAPP study guide says three hours. Follow the Pearson VUE booking.
+- AIGP study hours: IAPP guidance suggests at least ~30 hours; one prep site suggests 100–140 hours without a privacy/compliance background (not an IAPP figure).
+- IAPP individual professional membership USD295/year — from a third-party summary citing the IAPP store; confirm on iapp.org before buying.
+- Phone tripod prices (~£20–£30) not checked.
+- Whether Claude Code reads `.agents/skills/` directly — not confirmed; we link `.claude/skills` to it instead (`setup.ps1`).
+
+## Unverified — do NOT use on camera without checking
+- "Matt Pocock's skills repo has 300,000+ GitHub stars" (Gemini)
+- "Employer demand for AI governance skills jumped 112% YoY" (Gemini)
+- "+340% AI tutorial velocity" (Gemini)
+- "Ad RPM 10–28+ for AI governance" (Gemini)
+- "AIGP / ISO 42001 LI / CompTIA SecAI+ courses cost £1,795–£3,010+ per seat" (Gemini)
+- Specific reference video titles and view counts (Gemini) — check each link
+
+## Notes
+- The full ISO/IEC 42001 text is paid; free material is summaries only.
+- EU AI Act timelines changed in 2026 — always check the current consolidated position before filming.
+- IAPP training materials accessed through work are licensed content — don't reproduce them in videos or /teach sources.
