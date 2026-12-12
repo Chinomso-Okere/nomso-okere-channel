@@ -7,8 +7,8 @@ Channel rule: **primary sources, zero hype** — this applies to our own plannin
 |---|---|---|
 | /teach turns its folder into a stateful teaching workspace; doesn't teach from model memory; one mission per workspace | https://www.aihero.dev/skills-teach | 5 Dec 2026 |
 | /teach known issues: no level test, no exit criteria, quiz position bias, fabrication risk, no scheduling | https://www.aihero.dev/skills-teach.md | 5 Dec 2026 |
-| EU AI Act Digital Omnibus adopted and in force; stand-alone high-risk (Art. 6(2), Annex III) from **2 Dec 2027**; embedded in products (Art. 6(1), Annex I) from **2 Aug 2028** | Orrick (Jul 2026); Lewis Silkin (Jul 2026); Anadolu Agency | 5 Dec 2026 |
-| Article 50 transparency: systems placed on the market before 2 Aug 2026 have until **2 Dec 2026** | Lewis Silkin, Jul 2026 | 5 Dec 2026 |
+| EU AI Act Digital Omnibus adopted and in force; stand-alone high-risk (Art. 6(2), Annex III) from **2 Dec 2027**; embedded in products (Art. 6(1), Annex I) from **2 Aug 2028** | Regulation (EU) 2026/1744 (signed 8 Jul, published 24 Jul, in force 27 Jul 2026); AI Act Art. 113(c) as amended | 12 Dec 2026 (primary) |
+| Article 50 transparency: systems placed on the market before 2 Aug 2026 have until **2 Dec 2026** | AI Act Art. 111(4) as amended — applies to Art. 50(2) marking by providers of generative systems only; the rest of Art. 50 applies from 2 Aug 2026 | 12 Dec 2026 (primary) |
 | Herk Edit Kit exists: MIT, Mac/Windows/Linux, HyperFrames-based, ~2.5k stars (Nov 2026) | learnaiwithmariah.com guide; claudecodehq.com | 5 Dec 2026 |
 | video-use exists (browser-use/video-use); requires ElevenLabs API key | github.com/browser-use/video-use; claudekit.io | 5 Dec 2026 |
 | YouTube Partner Program from **1 Feb 2027**: 8,000 watch hours / 12 months or 20M Shorts views / 90 days (doubled). Current: 1,000 subs + 4,000 hrs or 10M Shorts views; 500 subs for fan funding | YouTube blog / support; No Film School; vidIQ | 5 Dec 2026 |
@@ -31,13 +31,19 @@ Channel rule: **primary sources, zero hype** — this applies to our own plannin
 | NIST released a **draft "Super Intelligence Risk Management Framework 2.0"** on 9 Dec 2026 — successor to AI RMF 1.0, backward-compatible, same four functions and 72 subcategories; comments to 8 Feb 2027; follows US EO 14434 (29 Sep 2026) | nist.gov news release (node 1914251) | 12 Dec 2026 |
 | NIST publishes an official crosswalk from AI RMF to ISO/IEC 42001 (FDIS) | airc.nist.gov crosswalk PDF | 12 Dec 2026 |
 | European Commission: ISO/IEC 42001's goals and definitions are not aligned with the AI Act's required quality management system; harmonised standards by CEN-CENELEC JTC 21 (first expected 2026); prEN 18286 entered public enquiry 30 Oct 2025 | digital-strategy.ec.europa.eu FAQ + standardisation page | 12 Dec 2026 |
+| **EN 18286:2026** (AI quality management system) is a harmonised standard under the AI Act: reference published in the Official Journal 14 Oct 2026; gives presumption of conformity for the requirements it covers | Commission Implementing Decision (EU) 2026/2274 of 12 Oct 2026 (EUR-Lex) | 12 Dec 2026 |
+| New AI Act bans (AI-generated non-consensual intimate content; child sexual abuse material) apply from **2 Dec 2026** | AI Act Art. 113(a) as amended; Commission timeline | 12 Dec 2026 |
+| AI literacy (AI Act Art. 4) now: providers and deployers must **take measures to support** staff AI literacy; no specific level mandated | Regulation (EU) 2026/1744; Commission AI literacy Q&A | 12 Dec 2026 |
+| Commission high-risk classification guidelines still a **draft**; consultation closed 23 Jul 2026; no adoption date found | digital-strategy.ec.europa.eu high-risk guidelines page | 12 Dec 2026 |
+| UK government **will not publish** the AI Management Essentials (AIME) tool; plans SME-focused guidance instead | gov.uk, DSIT consultation response, 6 Feb 2026 | 12 Dec 2026 |
+| NIST AI RMF 1.0: inventory of AI systems = GOVERN 1.6; documented roles = GOVERN 2.1; executive responsibility = GOVERN 2.3 (same numbers, reworded, in the SI RMF 2.0 draft) | NIST AI 100-1; NIST SP 2400-101 ipd | 12 Dec 2026 |
 
 ## Conflicting / unconfirmed
 - AIGP exam length: IAPP store/handbook say 2.75 hours; the 2026 IAPP study guide says three hours. Follow the Pearson VUE booking.
 - AIGP study hours: IAPP guidance suggests at least ~30 hours; one prep site suggests 100–140 hours without a privacy/compliance background (not an IAPP figure).
 - IAPP individual professional membership USD295/year — from a third-party summary citing the IAPP store; confirm on iapp.org before buying.
 - Phone tripod prices (~£20–£30) not checked.
-- Status of AI Act harmonised standards / prEN 18286 at Dec 2026 — not confirmed.
+- ICO final automated decision-making guidance (9 Dec 2026) and statutory AI code consultation (spring 2027) — seen in search extracts from ico.org.uk only; site was down for maintenance on 12 Dec. Open the pages before use.
 - "There is no NIST AI RMF certification" — consistent with its voluntary status, but no explicit NIST statement found yet.
 - Some 2026 secondary sources still state EU AI Act Annex III obligations became enforceable on 2 Aug 2026 — superseded by the Digital Omnibus (2 Dec 2027).
 - Whether Claude Code reads `.agents/skills/` directly — not confirmed; we link `.claude/skills` to it instead (`setup.ps1`).

@@ -1,6 +1,6 @@
 # Project Context — status, roadmap, open questions
 
-_Living document. Update Status, Open questions and the roadmap whenever things change. Last updated: 12 Dec 2026 (skills v1 added; launch checkpoints D27)._
+_Living document. Update Status, Open questions and the roadmap whenever things change. Last updated: 12 Dec 2026 (Video 2 topic scans done)._
 
 Related: `strategy/decisions.md` (all decisions) · `strategy/strategy-2027.md` (main reference).
 
@@ -54,7 +54,7 @@ Rule: the persona is a **decision filter, not a fence**.
 ## Plan to launch (11 Dec 2026 – 8 Jan 2027)
 | When | AI assistant | Me |
 |---|---|---|
-| **11–13 Dec** | Move project into this repo ✅. **research-brief** + **video-package** skills ✅ (12 Dec). **Video 1 research brief** ✅ draft (12 Dec, `research/briefs/iso42001-vs-aigp-vs-nist-ai-rmf.md`). Topic scans for the Video 2 slot (D29). | `setup.ps1` ✅. Gear arrives 12 Dec — quick mic test. Video 1 locked ✅ (D29). **Choose Video 2 by Mon 14 Dec** (D29). Commit the new skills. |
+| **11–13 Dec** | Move project into this repo ✅. **research-brief** + **video-package** skills ✅ (12 Dec). **Video 1 research brief** ✅ draft (12 Dec, `research/briefs/iso42001-vs-aigp-vs-nist-ai-rmf.md`). Topic scans for the Video 2 slot (D29) ✅ (12 Dec, `research/scans/`). | `setup.ps1` ✅. Gear arrives 12 Dec — quick mic test. Video 1 locked ✅ (D29). **Choose Video 2 by Mon 14 Dec** (D29). Commit the new skills ✅. |
 | **Week 2 (14–20 Dec): setup & practice** | Help with installs/errors | Work time: AIGP Domain I. Evenings: install Blackmagic Camera + Herk Edit Kit; read and verify the Video 1 brief (~1h) and **pass the three-follow-up test by Wed 16 Dec**; voice memo for Video 1. Weekend: **5–10 throwaway practice takes**, teleprompter test, **PiP test edit**. **Sun 20 Dec: go / slip decision** (D27). |
 | **Week 3 (21–27 Dec): make Video 1** | Video 2 research brief | video-package → script, cheat-sheet, artifact; rehearse; **record in segments by Wed 23 Dec**. Channel banner/about, LinkedIn refresh, newsletter set-up. |
 | **Week 4 (28–31 Dec): ship** | Video 3 research brief | Edit, thumbnail, title/description; **schedule for 1 Jan by 31 Dec**. |
@@ -71,7 +71,8 @@ Rule: the persona is a **decision filter, not a fence**.
 - **2 Dec 2027:** EU AI Act high-risk obligations (stand-alone, Annex III) apply. **2 Aug 2028:** high-risk AI embedded in products (Annex I).
 
 ## Open questions
-- [ ] **Choose the Video 2 topic by Mon 14 Dec** (D29). Confirm the rest of strategy v1.0 (`strategy/strategy-2027.md`) when ready.
+- [ ] **Choose the Video 2 topic by Mon 14 Dec** (D29). Scans recommend "First 30 days" in slot 2 and the Omnibus video in slot 6 (12 Mar), before high-risk classification. Confirm the rest of strategy v1.0 (`strategy/strategy-2027.md`) when ready.
+- [ ] **Update the Video 1 brief (F18/F19, sections 4–6):** the first AI Act harmonised standard, EN 18286:2026, is now official (see fact-check log).
 - [ ] Verify the Video 1 brief and pass the three-follow-up test by Wed 16 Dec (D27).
 - [ ] Claim LinkedIn custom URL to match.
 - [ ] Verify the editing kit can produce the PiP layout (Week 2 test).
@@ -80,7 +81,7 @@ Rule: the persona is a **decision filter, not a fence**.
 - [ ] Buy the ISO/IEC 42001 standard text — yes/no (can wait until H2 2027).
 
 ## Status
-- 12 Dec 2026: repo set up and checked in Claude Code and Antigravity. Skills v1 written (`research-brief`, `video-package` + channel voice). Video 1 locked and its brief drafted (note: NIST released a draft successor to the AI RMF on 9 Dec — covered in the brief). Next: verify brief; choose Video 2 (D29).
+- 12 Dec 2026: repo set up and checked in Claude Code and Antigravity. Skills v1 written (`research-brief`, `video-package` + channel voice). Video 1 locked and its brief drafted (note: NIST released a draft successor to the AI RMF on 9 Dec — covered in the brief). Video 2 topic scans done. Next: update and verify the Video 1 brief; choose Video 2 (D29).
 - Production: nothing recorded yet.
 
 ## History
