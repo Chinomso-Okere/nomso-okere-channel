@@ -4,7 +4,7 @@
 |---|---|
 | Video | NNNN-<slug> (or "unassigned") |
 | Route | A research-first / B learn-first |
-| Viewer | <default: professional newly handed AI governance> |
+| Viewer | <approver or builder — see strategy §2> |
 | Researched | <date> by <tool/model> |
 | **Status** | **Draft — not yet verified by Nomso** → change to "Verified by Nomso (<date>)" once section 11 is done |
 
@@ -37,7 +37,7 @@ Each disagreement: who says what [S#], and how the video should handle it ("sour
 (In Route B, include misconceptions from the learning records.)
 
 ## 8. Practitioner angle
-What the primary viewer should actually *do* with this on Monday: 3–6 concrete steps. Mark anything that's judgement rather than a sourced fact.
+What the viewer should actually *do* with this on Monday: 3–6 concrete steps. Mark anything that's judgement rather than a sourced fact.
 
 ## 9. Artifact idea
 The free resource this video should ship (template, checklist, decision tree, mapping): what it is, what it contains, why it helps.

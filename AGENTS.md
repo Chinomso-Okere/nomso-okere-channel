@@ -40,7 +40,9 @@ Then read whatever in `docs/` is relevant to the task. For background on how the
 | `archive/` | Superseded docs and the original Gemini conversation |
 
 ## Content rules (apply to every brief, script and artifact)
-- **Audience filter:** every video must be useful to the primary viewer — a professional newly handed AI governance responsibility (privacy, risk, compliance, ops, BA, PM). Secondary: people moving into AI governance careers. Not for hype seekers or people wanting legal advice.
+- **Build-led (D30):** at least half of videos are builds. Test for every video: "I build AI systems, test how they fail, and show how to govern them, using official sources." Claude Code is the tool, never the topic.
+- **Audience filter:** every video must be useful to at least one joint main audience and understandable to both: (1) **approvers** — professionals newly handed AI governance (privacy, risk, compliance, ops, BA, PM); (2) **builders** — people building with AI tools, including non-developers. Secondary: people moving into AI governance careers. Not for hype seekers or people wanting legal advice. Don't propose career-advice videos.
+- **Build claims (D33):** say what was tested, for which risks, in which use. Never "safe", "compliant" or "NIST certified". Fictional companies and made-up data only. For other people's projects: check the licence, test only our own copy, report security flaws privately first.
 - **Cite everything:** every factual or regulatory claim in a brief or script carries a source and section. If you can't source it, cut it or mark it `[UNVERIFIED]`.
 - **Scripts are written in my voice** for speaking (short sentences, one idea per line), segmented for recording. Use my voice-memo transcript when provided.
 - **Practitioner framing, not exam prep.** The AIGP Body of Knowledge is a coverage map, not a title source.

@@ -12,7 +12,7 @@
 - **Question:** "ISO 42001, AIGP, NIST AI RMF — what's the difference, and which one does my organisation actually need?"
 - **Outcome:** after watching, the viewer can explain what each one is in one sentence, and decide which (if any) fits their organisation's situation — using a simple decision sheet.
 - **In scope:** what each is, who it's for, whether it's certifiable, cost/access, how they relate, how they relate to the EU AI Act (briefly), the NIST draft update.
-- **Out of scope:** implementing ISO 42001 clause by clause (Season 3); EU AI Act obligations in detail (Videos 2/7); exam prep for AIGP. See section 13.
+- **Out of scope:** implementing ISO 42001 clause by clause (Season 3); EU AI Act obligations in detail (Video 6); exam prep for AIGP. See section 13.
 
 ## 2. Bottom line (max 5 bullets)
 - They are **three different kinds of thing**: ISO/IEC 42001 is a **certifiable management-system standard for organisations** [S1][S13]; the NIST AI RMF is **free, voluntary guidance** for managing AI risk [S2]; AIGP is a **credential for individual professionals** [S7].
@@ -82,7 +82,7 @@
 | "Anyone offering a 42001 certificate is legitimate." | Look for accredited certification (e.g. UKAS-accredited bodies); ISO/IEC 42006 sets the rules for certifiers. | [S12][S13] |
 
 ## 8. Practitioner angle — what to do on Monday _(judgement; mark as my view)_
-1. **Start an AI inventory** — you can't govern what you can't see (AI RMF Govern 1.6 maps to inventory controls in the crosswalk [S6]). _(Sets up Video 4.)_
+1. **Start an AI inventory** — you can't govern what you can't see (AI RMF Govern 1.6 maps to inventory controls in the crosswalk [S6]). _(Sets up Video 2.)_
 2. **Name your driver:** customer/procurement assurance → 42001 matters; EU market exposure → AI Act obligations matter (and 42001 helps but doesn't satisfy them); internal maturity only → NIST structure is enough to start.
 3. **Use the NIST four functions as your first structure** — free, flexible, and maps to 42001 later.
 4. **Invest in people** — a credential like AIGP is for you or your team, not a substitute for an organisational system.
@@ -142,4 +142,4 @@
 - **NIST SI RMF 2.0: what changed from 1.0** — once the final version lands (or a short explainer during the comment period). US-policy framing: keep strictly factual.
 - ISO/IEC 42001 implementation series (Season 3); ISO/IEC 42005 (AI impact assessment) and 23894 (AI risk guidance), which NIST also crosswalks.
 - prEN 18286 and AI Act quality management systems (Season 4).
-- AI inventory build (Video 4) — natural follow-on from section 8 step 1.
+- AI inventory build (Video 2) — natural follow-on from section 8 step 1.

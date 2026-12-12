@@ -2,6 +2,8 @@
 
 _Scanned 12 Dec 2026 for the Video 2 slot (15 Jan 2027, D29). A scan is not a brief: nothing here goes into a script without a full brief. Education, not legal advice._
 
+> **Outcome (D32, 12 Dec):** no video of its own; the dates fold into Video 6 (12 Mar). The verdict below is the original scan.
+
 **Verdict: GO LATER — slot 6 (12 Mar)**, directly before "Is your AI use case high-risk?" (slot 7). Simplest fallback: a straight swap into slot 3 (29 Jan).
 
 ## Current state

@@ -1,7 +1,7 @@
 # 2027 Strategy — Nomso Okere
 
 _"AI governance, implemented."_
-_Version 1.0 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 11 Dec 2026 for D20–D23 and the repo move · next review: end of Season 1 (early April 2027)._
+_Version 1.1 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 12 Dec 2026: build-led (D30–D33) · next review: end of Season 1 (early April 2027)._
 
 **What this document is:** the one place I reopen when I'm unsure what to do, or whether to carry on. It answers: what am I doing, for whom, and how will I know it's working?
 **What it isn't:** a content calendar, scripts or production details (see `docs/production-system.md`), or a revenue plan.
@@ -12,8 +12,11 @@ _Version 1.0 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 
 
 **Direction (fixed for 2027):** I'm becoming the AI governance practitioner who shows how it actually gets implemented — from the official source to working controls — for the people who have to do it.
 
+**The test for every video, in one sentence:**
+> I build AI systems, test how they fail, and show how to govern them, using official sources.
+
 **Positioning statement:**
-> For professionals who've just been handed AI governance, I show how to actually implement it — from the official source to working controls and templates you can use on Monday. Unlike law-firm briefings and certification courses, every video is grounded in primary sources and ships something usable, from a business analyst and published AI researcher who works in evidence-based public-sector review.
+> For people who have to build or approve AI at work, I build real AI systems and show how to test, control and govern them — from the official source to working controls and templates you can use on Monday. Unlike law-firm briefings and certification courses, I build it on screen. Unlike most AI build channels, I show where it fails and what the rules say. From a business analyst and published AI researcher, not a software developer.
 
 **Why I'm credible (proof points):**
 - 6+ years as a business analyst: requirements → controls, process maps → AI lifecycle, stakeholder sign-off → governance forums.
@@ -29,14 +32,16 @@ _Version 1.0 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 
 
 | Tier | Who | Role |
 |---|---|---|
-| **Primary** | Professionals newly handed AI governance responsibility: privacy, risk, compliance, operations, BAs, PMs | **Every video must be useful to them** |
-| Secondary | People moving into an AI governance career | Served by my learning-in-public story + occasional career videos |
-| Guest | People building AI products who must meet the rules | Welcome on build videos |
+| **Joint main: approvers** | Professionals newly handed AI governance responsibility: privacy, risk, compliance, operations, BAs, PMs | Learn what to ask for, check and sign off |
+| **Joint main: builders** | People building with AI tools (Claude Code, agents, open-source models), including non-developers | Learn to build AI that can be tested, controlled and trusted |
+| Secondary | People moving into an AI governance career | Served by watching the work being done. No career-advice videos planned |
 | Not for | Hype seekers, people wanting legal advice, exam crammers | — |
 
-The persona is a **filter, not a fence**: topics can be broad; the test is "is this useful to the primary viewer?"
+**Filter, not a fence:** every video must be useful to at least one joint main audience and understandable to both.
 
-**What the primary viewer is struggling with:**
+**What builders are struggling with:** "it works, but is it safe to use?" — data leaks, prompt injection, untested outputs, and no idea which rules apply.
+
+**What approvers are struggling with:**
 - "Where do I even start?" — no inventory, no policy, no owner.
 - Too many frameworks (EU AI Act, ISO 42001, NIST AI RMF) and no idea which apply.
 - Leadership wants AI adopted quickly *and* safely; they're stuck in the middle.
@@ -53,7 +58,7 @@ Order of payoff: **career → consulting readiness → products → ad income.**
 
 | Quarter | Career & credentials | Content & brand | Consulting readiness |
 |---|---|---|---|
-| **Q1 (Jan–Mar)** | AIGP studied and sat by end of March; LinkedIn refocused | Season 1 shipped (7 videos, 7 artifacts); newsletter live | HMRC declaration in place |
+| **Q1 (Jan–Mar)** | AIGP studied and sat by end of March; LinkedIn refocused | Season 1 shipped (7 videos, 7 artifacts), including one AI system built, tested and assessed; newsletter live | HMRC declaration in place |
 | **Q2 (Apr–Jun)** | Start applying for AI governance roles (internal and external); first real governance practice (approved work project or pro bono) | Season 2: governance-in-practice; first series that clearly works | Portfolio page: videos + artifacts + paper |
 | **Q3 (Jul–Sep)** | ISO/IEC 42001 Lead Implementer course + exam | Season 3: ISO 42001 implementation series | First anonymised case study (if real practice exists) |
 | **Q4 (Oct–Dec)** | AI governance role secured or in final stages | Season 4: EU AI Act high-risk run-up (2 Dec 2027) | Test one paid offer **only if** HMRC approval and my role allow |
@@ -62,14 +67,16 @@ Order of payoff: **career → consulting readiness → products → ad income.**
 
 ## 4. Content strategy
 
-### Pillars
-1. **Explain from the source (~60%)** — pulling scattered official material (laws, standards, frameworks, guidance) into plain English, every claim cited.
-2. **Build it (~25%)** — hands-on builds (Claude Code, spreadsheets, templates) that turn governance into working tools.
-3. **Do it at work (~15%)** — practical how-tos: first 30 days, running a governance forum, writing a policy, vendor checks. Later: anonymised case studies.
+### Pillars (D30)
+1. **Build and test it (at least half)** — build AI systems and governance tools with Claude Code and open-source models; try to break them, evaluate them, add controls.
+2. **Explain from the source (~30%)** — laws, standards and frameworks in plain English, every claim cited.
+3. **Do it at work (~20%)** — practical how-tos: first 30 days, policies, vendor checks, governance forums. Later: anonymised case studies.
+
+**Lead with a problem people recognise; make governance the payoff.** "I built an AI hiring assistant, then tried to break it" — not "Applying NIST to an AI system". Never Claude Code for its own sake, tool reviews, or making money with AI.
 
 ### Formats
 - **Explainer** (10–14 min): source-grounded, one clear outcome.
-- **Build** (12–18 min): screen-led, ends with a working artifact.
+- **Build** (12–18 min): screen-led, ends with a working artifact. The default format.
 - **Walkthrough** (8–12 min): a realistic scenario taken step by step.
 - **Look (D23):** full-frame hook/intro/close; body with me in a side picture-in-picture box and visuals filling the frame.
 
@@ -78,25 +85,30 @@ Order of payoff: **career → consulting readiness → products → ad income.**
 - Every factual claim has a **citation** to a primary source (via the research brief); regulations are rechecked the week of filming.
 - **Practitioner framing, not exam framing.** The AIGP domains are my coverage map, not my titles.
 - **Scripts in my voice (D20):** voice memo → script; Videos 1–5 fully scripted, 6–10 partly scripted, then bullets when ready. Never publish what I couldn't explain without the script.
+- **One system per season, carried across videos (D31)** — not a new project each time. Only show what I could explain without the script.
+- **Say exactly what a build proves (D33):** "tested for these risks, in this use", never "safe", "compliant" or "NIST certified". See section 9.
 - **Research 3–5 weeks ahead (D22);** keep 2–3 topics ready; swap rather than rush.
 
 ### 12-month topic map
-Season 1 follows AIGP **Domains I–II** (foundations; laws, standards and frameworks), matching my study order. Season 2 follows **Domains III–IV** (governing development; governing deployment and use). Season 3 follows ISO/IEC 42001. Season 4 follows the EU AI Act high-risk deadline.
+Season 1 covers AIGP **Domains I–II** (foundations; laws, standards and frameworks), with early build videos touching III–IV. Season 2 follows **Domains III–IV** (governing development; governing deployment and use). Season 3 follows ISO/IEC 42001. Season 4 follows the EU AI Act high-risk deadline.
 
-**Season 1 (Jan–Mar) — "Getting started with AI governance"** _(publish Fridays, every 2 weeks)_
+**Season 1 (Jan–Mar) — "Build it, break it, govern it"** _(publish Fridays, every 2 weeks; D32)_
+Season system: **an AI hiring assistant that screens CVs**, for a fictional company, using made-up CVs.
 | # | Date | Working title | Pillar | Artifact | AIGP link |
 |---|---|---|---|---|---|
-| 1 | 1 Jan | ISO 42001 vs AIGP vs NIST AI RMF: which actually matters for your organisation? | Explain | "Which framework applies?" comparison sheet | II.D |
-| 2 | 15 Jan | The EU AI Act just changed: what the Digital Omnibus means and the new dates | Explain | Timeline + obligations-by-role checklist | II.C |
+| 1 | 1 Jan | ISO 42001 vs AIGP vs NIST AI RMF: which actually matters for your organisation? _(locked, D29)_ | Explain | "Which framework applies?" comparison sheet | II.D |
+| 2 | 15 Jan | I built an AI inventory and risk register with Claude Code | Build | Inventory + risk register template | I.C |
 | 3 | 29 Jan | You've just been handed AI governance: your first 30 days | Do it at work | 30-day starter plan | I.B |
-| 4 | 12 Feb | Build an AI system inventory in an afternoon | Build | AI inventory template | I.C |
-| 5 | 26 Feb | Your privacy programme is already half your AI governance (GDPR and AI) | Explain | DPIA → AI impact assessment mapping | II.A |
-| 6 | 12 Mar | Write an AI use policy people will actually follow | Do it at work | AI use policy template | I.B / I.C |
-| 7 | 26 Mar | Is your AI use case high-risk? EU AI Act classification, step by step | Explain | Risk classification decision tree | II.C / IV.A |
+| 4 | 12 Feb | I built an AI hiring assistant, then tried to break it | Build | "Try to break it" test checklist | Domain III |
+| 5 | 26 Feb | Can you trust it? How to test an AI system | Build | AI evaluation plan template | Domain III |
+| 6 | 12 Mar | Is my AI high-risk? Checking it against the EU AI Act (with the current dates) | Explain | Classification decision tree + dates | II.C / IV.A |
+| 7 | 26 Mar | Adding controls: would a regulated company approve my AI? | Build | Approval evidence checklist | Domains III–IV |
+
+**Swap rule:** if the inventory tool isn't working by **Sun 3 Jan**, swap Videos 2 and 3.
 Slip rule: if a cycle slips, **drop a video rather than cram.** Five good videos beat seven rushed ones. (Launch slip rule: D24.)
 
 **Season 2 (Apr–Jun) — "Governing AI in practice"** _(outline)_
-AI risk and impact assessments · buying AI: vendor and third-party due diligence · testing and evaluating AI systems (my research edge; NIST "Measure") · human oversight that actually works · agentic AI: new risks and controls · monitoring after go-live · career video: how I prepared for AIGP (secondary audience).
+New season system: **an AI agent**, its risks and its controls · assessing someone else's open-source project against NIST AI RMF and the EU AI Act · human oversight that actually works · monitoring after go-live · GDPR and AI: DPIA → AI impact assessment mapping (moved from Season 1) · an AI use policy people will follow (moved from Season 1) · buying AI: vendor due diligence.
 
 **Season 3 (Jul–Sep) — "Implementing ISO/IEC 42001"** _(outline)_
 What an AI management system really is · scoping it · building the risk process · controls and the Statement of Applicability · internal audit readiness · build: one control mapping across ISO 42001, NIST AI RMF and the EU AI Act.
@@ -182,6 +194,7 @@ What may change when: **direction** — not in 2027 · **strategy** (audience, p
 - **Sources:** primary sources first; every claim cited; regulatory facts rechecked before filming; corrections pinned publicly when needed.
 - **Licensed material:** no IAPP training content (or other paid course material) reproduced in videos or sources. ISO text summarised in my own words, never shown.
 - **Honesty:** practitioner learning in public; not legal advice; credentials and papers stated exactly.
+- **Builds (D33):** fictional companies and made-up data only; never tax, benefits or other government casework. Other people's projects: check the licence, test only my own copy, report security flaws privately to the maintainer before any video. Call EU AI Act work a "readiness review": the answer depends on the system's use and my role, not just its code.
 - **No hype:** banned phrases in the channel-voice reference (`.agents/skills/video-package/`); no "make money with AI".
 
 ---
@@ -191,6 +204,7 @@ What may change when: **direction** — not in 2027 · **strategy** (audience, p
 | Risk | Early warning | Response |
 |---|---|---|
 | Burnout | Using the Wednesday buffer every week; dreading the weekend | Drop to 5 videos that season; simplify edits |
+| Builds overrun | Still coding in recording week | Cut the build, not the testing; show a smaller working version; use the swap rule |
 | Slow growth | Flat impressions after 6+ videos | Follow the review rules; improve titles/thumbnails first |
 | Public factual mistake | Correction in comments | Pin a correction, fix the artifact, thank the person — it builds trust |
 | Conflict with work | Any concern raised by HMRC | Pause and resolve before publishing anything further |

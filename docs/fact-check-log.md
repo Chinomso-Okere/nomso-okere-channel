@@ -37,6 +37,12 @@ Channel rule: **primary sources, zero hype** — this applies to our own plannin
 | Commission high-risk classification guidelines still a **draft**; consultation closed 23 Jul 2026; no adoption date found | digital-strategy.ec.europa.eu high-risk guidelines page | 12 Dec 2026 |
 | UK government **will not publish** the AI Management Essentials (AIME) tool; plans SME-focused guidance instead | gov.uk, DSIT consultation response, 6 Feb 2026 | 12 Dec 2026 |
 | NIST AI RMF 1.0: inventory of AI systems = GOVERN 1.6; documented roles = GOVERN 2.1; executive responsibility = GOVERN 2.3 (same numbers, reworded, in the SI RMF 2.0 draft) | NIST AI 100-1; NIST SP 2400-101 ipd | 12 Dec 2026 |
+| AI for recruitment or selection, including filtering job applications and evaluating candidates, is a listed high-risk use: EU AI Act Annex III, point 4(a) (exceptions in Art. 6(3); never where it profiles people) | ai-act-service-desk.ec.europa.eu Annex III and Art. 6 | 12 Dec 2026 |
+| EU AI Act doesn't apply to AI systems released under free and open-source licences unless placed on the market or put into service as high-risk, or covered by Art. 5 or 50 (Art. 2(12)); doesn't apply to research, testing or development before market, except real-world testing (Art. 2(8)) | ai-act-service-desk.ec.europa.eu Art. 2 | 12 Dec 2026 |
+| Changing the purpose of an existing AI system so that it becomes high-risk can make you its provider (Art. 25(1)(c)) | ai-act-service-desk.ec.europa.eu Art. 25 | 12 Dec 2026 |
+| NIST AI RMF 1.0 says its Core actions are not a checklist | NIST AI 100-1, section 5 | 12 Dec 2026 |
+| Inspect: open-source LLM evaluation framework from the UK AI Security Institute and Meridian Labs | inspect.aisi.org.uk | 12 Dec 2026 |
+| OWASP publishes a Top 10 for LLM Applications 2026 and a separate Top 10 for Agentic Applications for 2026 | genai.owasp.org | 12 Dec 2026 |
 
 ## Conflicting / unconfirmed
 - AIGP exam length: IAPP store/handbook say 2.75 hours; the 2026 IAPP study guide says three hours. Follow the Pearson VUE booking.

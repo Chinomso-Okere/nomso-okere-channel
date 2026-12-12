@@ -2,6 +2,8 @@
 
 _Scanned 12 Dec 2026 for the Video 2 slot (15 Jan 2027, D29). A scan is not a brief: nothing here goes into a script without a full brief._
 
+> **Outcome (D32, 12 Dec):** goes in slot 3 (29 Jan), or slot 2 if the inventory build isn't ready by 3 Jan. The verdict below is the original scan.
+
 **Verdict: GO NOW — slot 2 (15 Jan).** If it doesn't go in slot 2, keep it in **slot 3 (29 Jan)** and no later: it sets up the inventory (4) and policy (6) videos.
 
 ## Current state
