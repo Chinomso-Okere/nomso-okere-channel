@@ -47,6 +47,9 @@ Channel rule: **primary sources, zero hype** — this applies to our own plannin
 | Inspect: open-source LLM evaluation framework from the UK AI Security Institute and Meridian Labs | inspect.aisi.org.uk | 12 Dec 2026 |
 | OWASP publishes a Top 10 for LLM Applications 2026 and a separate Top 10 for Agentic Applications for 2026 | genai.owasp.org | 12 Dec 2026 |
 | Promptfoo: open-source LLM evaluation and automated red-teaming CLI/YAML tool (tracks token usage/cost; local/self-hosted execution available) | promptfoo.dev | 12 Dec 2026 |
+| NIST AI RMF 1.0 testing/monitoring subcategories: `MAP 2.3` (TEVV considerations), `MEASURE 2.5` (validity/reliability), `MEASURE 2.6` (safety risks/fail-safe), `MEASURE 2.7` (security/resilience), `MANAGE 4.1` (post-deployment monitoring, override, incident response) | airc.nist.gov (NIST AI 100-1) | 12 Dec 2026 |
+| EU AI Act Chapter III high-risk technical duties: `Art. 12` (automatic event record-keeping/logging), `Art. 14` (human oversight, automation-bias awareness, override/stop), `Art. 15` (accuracy, robustness, cybersecurity) | ai-act-service-desk.ec.europa.eu | 12 Dec 2026 |
+| UK ICO AI & data protection guidance: vast majority of AI uses involving personal data require a DPIA (Art. 35 UK GDPR); human review must be meaningful (not rubber-stamping) with real power to overturn outputs | ico.org.uk (search summary — verify live page on screen before quoting exact wording) | 12 Dec 2026 |
 
 ## Conflicting / unconfirmed
 - AIGP exam length: IAPP store/handbook say 2.75 hours; the 2026 IAPP study guide says three hours. Follow the Pearson VUE booking.

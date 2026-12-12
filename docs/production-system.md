@@ -68,24 +68,8 @@ Plus a channel-voice reference (tone, banned hype phrases, "not legal advice") a
 Not buying now: dynamic USB mic + boom arm, second light, reflector, mirrorless camera (not before ~Video 15), dedicated teleprompter.
 Room tips: face the light; soft furnishings reduce echo; record a 10-second room-tone clip each session.
 
-## Schedule (Season 1, from Jan 2027)
-Budget: 10h/week work-time AIGP study (separate) + 16h/week personal for the channel, planned on ~12h.
-Cadence: **one long-form video every 2 weeks** (D12). Research/learning runs **3–5 weeks ahead** of publishing (D22). Go weekly only when a video takes <10h end to end and editing <4h.
-
-**Two-week cycle (personal time only):**
-| | Week A — research, script, prep | Week B — record, edit, ship |
-|---|---|---|
-| Mon eve (2h) | research-brief for a *future* video + verify sources | LinkedIn post 1 + newsletter draft |
-| Tue eve (2h) | Voice memo + video-package → script for *this* video | Edit review: approve cuts, fix visuals |
-| Wed eve | **Off (buffer)** | **Off (buffer)** |
-| Thu eve (2h) | Cheat-sheet + artifact build | Thumbnail, title, description; schedule |
-| Fri eve (2h) | Rehearse script aloud; fix stumbles | Shorts cuts + LinkedIn post 2 |
-| Sat (3h) | Prepare visuals for body segments | Record in segments + screen recordings |
-| Sun (3h) | /teach session if a Route B topic is coming, or rest | Rough edit with kit; publish/schedule |
-≈ 14h planned per week at most, with Wed as a standing buffer. Commit the repo at the end of each session.
-
-- Video 1 will realistically take 15–25 hours; ~9–10 hours/video is a target for around Video 5.
-- Keep 2–3 topics researched ahead; check analytics once a week (Sunday).
+## Pace & workflow (D37)
+You set the pace — let real experience across your first few videos tell you whether weekly, biweekly, or monthly fits best. Aim for **research-first** (`research-brief` → optional `/teach` only if a concept feels unclear → voice memo → `video-package` → record in short segments → edit → publish/repurpose). Commit the repo at the end of a working session.
 
 ## Reference videos for style (D35 — references only; verify links before use)
 These are **reference patterns only** — in practice, lean on 1–2 and make the style my own, always ending in AI governance/assurance rather than generic AppSec or pure dev benchmarks. Save screenshots into `docs/style-refs/` — AI tools can't watch YouTube links.

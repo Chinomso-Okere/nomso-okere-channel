@@ -8,7 +8,7 @@ description: Research a topic for a Nomso Okere video and write a verified, prim
 Turn one video topic into a single, verified brief: scattered official material pulled together, every key claim tied to a source, with a list of what Nomso must personally check before filming. The brief is the factual foundation for the script — if it's wrong, the video is wrong.
 
 ## Inputs
-- **Topic / working title** (required). Usually from the Season table in `strategy/strategy-2027.md` §4.
+- **Topic / working title** (required). Usually from the topic backlog in `strategy/strategy-2027.md` §6 (or whatever Nomso picks next).
 - **Video number + slug** (optional, e.g. `0001-iso42001-vs-aigp-vs-nist`).
 - **Route** (A research-first, default; B learn-first). In Route B, also read `learning/ai-governance/RESOURCES.md` and the latest files in `learning/ai-governance/learning-records/`.
 - **Viewer** — the unified technical-governance lens in `strategy/strategy-2027.md` §2 (approvers and responsible AI builders). Note which angle leads (approver-led or builder-led), and ensure the brief crosses from mechanics/testing into governance accountability.
@@ -24,7 +24,7 @@ When asked to **scan**, **check** or **compare** candidate topics (not write a f
 Save scans to `research/scans/<yyyy-mm-dd>-<slug>.md`. A scan is not a brief: nothing in it goes into a script without a full brief.
 
 ## Before you start
-1. Read `AGENTS.md` (guardrails), `strategy/strategy-2027.md` §2 and §4, and `docs/fact-check-log.md` (reuse facts already verified; don't re-research them without reason).
+1. Read `AGENTS.md` (guardrails), `strategy/strategy-2027.md` §2–§3, and `docs/fact-check-log.md` (reuse facts already verified; don't re-research them without reason).
 2. If `research/briefs/<slug>.md` exists, update it rather than starting over, and note what changed.
 3. If the topic or scope is unclear, ask at most two questions. Otherwise proceed and state your scope assumptions in the brief.
 

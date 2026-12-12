@@ -11,7 +11,7 @@ Produce everything Nomso needs to rehearse and record one video. The script must
 - **Brief:** `research/briefs/<slug>.md` (required unless working from the /teach workspace only).
 - **Video number + slug**, e.g. `0001-iso42001-vs-aigp-vs-nist` → folder `videos/0001-iso42001-vs-aigp-vs-nist/`.
 - **Voice-memo transcript** (strongly recommended): `videos/NNNN-<slug>/voice-memo.md` or pasted. If missing, ask for it once. If Nomso says go ahead without it, proceed and mark the script `DRAFT — no voice memo; expect more rewriting`.
-- **Format:** Explainer (default), Build or Walkthrough — see `strategy/strategy-2027.md` §4.
+- **Format:** Explainer (default), Build or Walkthrough — see `strategy/strategy-2027.md` §3.
 - **Scripting level** (D20): Videos 1–5 **full**; 6–10 **partial** (hook, intro, close and transitions written out; body as bullets); 11+ **bullets**, unless Nomso says otherwise.
 
 ## Before you start

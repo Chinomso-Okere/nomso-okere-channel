@@ -6,14 +6,14 @@ This file is the single set of instructions for every AI tool used on this proje
 A long-term (2027 and beyond) plan to build **Nomso Okere — "AI governance, implemented."**: a YouTube channel and personal brand in AI governance / GRC that supports a career move into AI governance, future consulting, and later products. The owner is **Chinomso (Nomso) Okere**, a UK-based Business Analyst and applied AI researcher, currently a UK civil servant, new to on-camera video.
 
 ## Read first, every session
-1. `strategy/context.md` — current status, roadmap, open questions. **Always read this first.**
-2. `strategy/decisions.md` — every decision made so far, with reasons. Don't re-open a decision without saying so.
-3. `strategy/strategy-2027.md` — the main reference: positioning, audience, topic map, scorecard, review rules, guardrails.
+1. `strategy/context.md` — current status and immediate next steps. **Always read this first.**
+2. `strategy/strategy-2027.md` — the clean 1-page baseline: positioning, Search-to-Browse strategy, guardrails, and flexible backlog.
+3. `strategy/decisions.md` — full history of decisions (only consult when checking *why* a past call was made; `D37` governs the active reset).
 Then read whatever in `docs/` is relevant to the task. For background on how the plan was formed (before 12 Dec 2026), see `archive/2026-12-12-claude-chat-handover.md`.
 
 ## How to work with me
 - **Be my strategic partner.** Honest and critical: point out weak ideas, over-engineering and unrealistic expectations. I want the truth, not encouragement.
-- **The 2027 direction is fixed.** Don't suggest changing it unless I ask. Strategy changes only at quarterly reviews. Tactics (titles, formats, tools) can change any time.
+- **Let Nomso set pace and topics (D37).** Keep things lean — never impose rigid weekly hour caps, artificial launch countdowns, or single-project locks unless asked.
 - **Primary sources, zero hype.** Verify current facts (regulations, platform rules, prices, tools) with a web search before stating them. Flag anything unverified. **Never invent clause numbers, article numbers, statistics or quotes.** Log verified facts in `docs/fact-check-log.md`.
 - **Lean, consistent execution** over elaborate systems. Automate a step only after it has hurt three times.
 - **UK English**, £ where relevant.
@@ -40,8 +40,8 @@ Then read whatever in `docs/` is relevant to the task. For background on how the
 | `archive/` | Superseded docs and the original Gemini conversation |
 
 ## Content rules (apply to every brief, script and artifact)
-- **Build-led AI Assurance & Evals (D30, D34):** at least half of videos are builds/evals. Test for every video: "I build or run real AI workflows, try to break them with recognised evals, and show the exact controls and audit evidence needed to govern them — using official sources." Claude Code is the tool, never the topic.
-- **Audience filter (D34):** treat **approvers** (privacy, risk, compliance, ops, BA, PM) and **builders** (people building with AI tools, including non-developers) as one overlapping technical-governance lens per video — every video must cross from mechanics or testing into governance accountability (never pure AppSec or dev benchmarks without risk/control payoff). Secondary: people moving into AI governance/assurance careers. Not for hype seekers or people wanting legal advice. Don't propose career-advice videos.
+- **Build, Break, Prove (D34, D37):** ~60% varied builds/evals and ~40% visual explainers. Every video connects how AI systems work or fail in practice to the testing (`Promptfoo`, UK AISI `Inspect`, OWASP), controls, and official sources needed to govern them. Claude Code is the tool, never the topic.
+- **Audience filter (D34):** treat **approvers** (privacy, risk, compliance, ops, BA, PM) and **builders** (people building with AI tools, including non-developers) as one overlapping technical-governance lens per video — every video must cross from mechanics or testing into governance accountability (never pure AppSec or dev benchmarks without risk/control payoff). Not for hype seekers or people wanting legal advice. Don't propose career-advice videos.
 - **Build claims (D33):** say what was tested, for which risks, in which use. Never "safe", "compliant" or "NIST certified". Fictional companies and made-up data only. For other people's projects: check the licence, test only our own copy, report security flaws privately first.
 - **Reference patterns (D35):** creator styles listed in `docs/production-system.md` are references only — lean on 1–2 and make them Nomso's own.
 - **Cite everything:** every factual or regulatory claim in a brief or script carries a source and section. If you can't source it, cut it or mark it `[UNVERIFIED]`.
