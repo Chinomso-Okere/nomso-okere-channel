@@ -55,7 +55,7 @@ Rule: **treat approvers and builders as one unified technical-governance audienc
 | When | AI assistant | Me |
 |---|---|---|
 | **11–13 Dec** | Move project into this repo ✅. **research-brief** + **video-package** skills ✅ (12 Dec). **Video 1 research brief** ✅ draft (12 Dec, `research/briefs/iso42001-vs-aigp-vs-nist-ai-rmf.md`). Topic scans for the Video 2 slot (D29) ✅ (12 Dec, `research/scans/`). | `setup.ps1` ✅. Gear arrives 12 Dec — quick mic test. Video 1 locked ✅ (D29). Video 2 chosen ✅ (D32). Commit the new skills ✅. |
-| **Week 2 (14–20 Dec): setup & practice** | Help with installs/errors | Work time: AIGP Domain I. Evenings: install Blackmagic Camera + Herk Edit Kit; read and verify the Video 1 brief (~1h) and **pass the three-follow-up test by Wed 16 Dec**; voice memo for Video 1 (reframe close for Direction B). Weekend: **5–10 throwaway practice takes**, teleprompter test, **60–90s raw+OBS PiP test edit** (check audio sync, phone VFR, bottom-20% zone). **Sun 20 Dec: go / slip decision** (D27). |
+| **Week 2 (14–20 Dec): setup & practice** | Help with installs/errors | Work time: AIGP Domain I. Evenings: install Blackmagic Camera + Herk Edit Kit; read and verify the Video 1 brief (~1h) and **pass the three-follow-up test by Wed 16 Dec**; voice memo for Video 1 (close points: brief, section 8). Weekend: **5–10 throwaway practice takes**, teleprompter test, **60–90s raw+OBS PiP test edit** (check audio sync, phone VFR, bottom-20% zone). **Sun 20 Dec: go / slip decision** (D27). |
 | **Week 3 (21–27 Dec): make Video 1** | Video 2 brief and a one-page build plan (smallest useful version); keep the fallback brief for "First 30 days" ready for the 3 Jan swap | video-package → script, cheat-sheet, artifact; rehearse; **record in segments by Wed 23 Dec**. Channel banner/about, LinkedIn refresh, newsletter set-up. |
 | **Week 4 (28–31 Dec): ship** | Help build the inventory tool; finish the fallback brief | Edit, thumbnail, title/description; **schedule for 1 Jan by 31 Dec**. Build the inventory and risk register tool: **working by Sun 3 Jan, or swap Videos 2 and 3** (D32). |
 | **1–8 Jan** | — | Video 1 live (soft launch). **LinkedIn announcement Mon 4 Jan**. Record Video 2 for 15 Jan. |
@@ -75,7 +75,7 @@ Rule: **treat approvers and builders as one unified technical-governance audienc
 - [ ] **Confirm strategy v1.2** (`strategy/strategy-2027.md`, D17, D34–D36).
 - [ ] **Verify ICO 9 Dec 2026 ADM guidance** directly once `ico.org.uk` is accessible (for Video 6 UK/EU comparison; see `docs/fact-check-log.md`).
 - [ ] **Decide where build code lives** before starting the Video 2 build. Proposal: its own repo, outside this one.
-- [ ] **Update the Video 1 brief (F18/F19, sections 4–6):** the first AI Act harmonised standard, EN 18286:2026, is now official (see fact-check log).
+- [x] Video 1 brief updated (12 Dec): EN 18286:2026 is now official; close reframed for Direction B.
 - [ ] Verify the Video 1 brief and pass the three-follow-up test by Wed 16 Dec (D27).
 - [ ] Claim LinkedIn custom URL to match.
 - [ ] Verify the editing kit can produce the PiP layout (Week 2 test).
@@ -84,7 +84,7 @@ Rule: **treat approvers and builders as one unified technical-governance audienc
 - [ ] Buy the ISO/IEC 42001 standard text — yes/no (can wait until H2 2027).
 
 ## Status
-- 12 Dec 2026: repo set up and checked in Claude Code and Antigravity. Skills v1 written (`research-brief`, `video-package` + channel voice). Video 1 locked and its brief drafted (note: NIST released a draft successor to the AI RMF on 9 Dec — covered in the brief). Video 2 topic scans done. Plan sharpened to **Direction B (AI Assurance & Evals, D34–D36)** with Season 1 updated to pull the hiring-assistant eval arc into Jan–Feb and add a UK comparative lens. Next: update and verify the Video 1 brief; plan the Video 2 build (D32, D36).
+- 12 Dec 2026: repo set up and checked in Claude Code and Antigravity. Skills v1 written (`research-brief`, `video-package` + channel voice). Video 1 locked and its brief drafted (note: NIST released a draft successor to the AI RMF on 9 Dec — covered in the brief). Video 2 topic scans done. Plan sharpened to **Direction B (AI Assurance & Evals, D34–D36)** with Season 1 updated to pull the hiring-assistant eval arc into Jan–Feb and add a UK comparative lens. Video 1 brief updated for EN 18286:2026 and the Direction B close. Next: I verify the Video 1 brief (section 11) by Wed 16 Dec; plan the Video 2 build (D32, D36).
 - Production: nothing recorded yet.
 
 ## History
