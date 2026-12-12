@@ -9,7 +9,7 @@ A long-term (2027 and beyond) plan to build **Nomso Okere — "AI governance, im
 1. `strategy/context.md` — current status, roadmap, open questions. **Always read this first.**
 2. `strategy/decisions.md` — every decision made so far, with reasons. Don't re-open a decision without saying so.
 3. `strategy/strategy-2027.md` — the main reference: positioning, audience, topic map, scorecard, review rules, guardrails.
-Then read whatever in `docs/` is relevant to the task.
+Then read whatever in `docs/` is relevant to the task. For background on how the plan was formed (before 12 Dec 2026), see `archive/2026-12-12-claude-chat-handover.md`.
 
 ## How to work with me
 - **Be my strategic partner.** Honest and critical: point out weak ideas, over-engineering and unrealistic expectations. I want the truth, not encouragement.
@@ -44,7 +44,7 @@ Then read whatever in `docs/` is relevant to the task.
 - **Cite everything:** every factual or regulatory claim in a brief or script carries a source and section. If you can't source it, cut it or mark it `[UNVERIFIED]`.
 - **Scripts are written in my voice** for speaking (short sentences, one idea per line), segmented for recording. Use my voice-memo transcript when provided.
 - **Practitioner framing, not exam prep.** The AIGP Body of Knowledge is a coverage map, not a title source.
-- **No hype language** (see the channel-voice reference in `.agents/skills/video-package/` once it exists): no "game-changer", "this changes everything", "make money with AI", etc.
+- **No hype language** (see `.agents/skills/video-package/references/channel-voice.md`): no "game-changer", "this changes everything", "make money with AI", etc.
 - Governance content is **education, not legal advice** — say so where relevant.
 
 ## Hard guardrails

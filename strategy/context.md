@@ -1,6 +1,6 @@
 # Project Context — status, roadmap, open questions
 
-_Living document. Update Status, Open questions and the roadmap whenever things change. Last updated: 11 Dec 2026 (moved from Claude Project into this repo)._
+_Living document. Update Status, Open questions and the roadmap whenever things change. Last updated: 12 Dec 2026 (skills v1 added; launch checkpoints D27)._
 
 Related: `strategy/decisions.md` (all decisions) · `strategy/strategy-2027.md` (main reference).
 
@@ -54,13 +54,13 @@ Rule: the persona is a **decision filter, not a fence**.
 ## Plan to launch (11 Dec 2026 – 8 Jan 2027)
 | When | AI assistant | Me |
 |---|---|---|
-| **11–13 Dec** | Move project into this repo ✅. Write **research-brief** + **video-package** skills into `.agents/skills/`. Write **Video 1 research brief** into `research/briefs/`. | Create repo folder + run `setup.ps1`. Gear arrives 12 Dec — quick mic test. Finish strategy review. |
-| **Week 2 (14–20 Dec): setup & practice** | Help with installs/errors | Work time: AIGP Domain I. Evenings: install Blackmagic Camera + Herk Edit Kit; read and verify the Video 1 brief (~1h); voice memo for Video 1. Weekend: **5–10 throwaway practice takes**, teleprompter test, **PiP test edit**. |
+| **11–13 Dec** | Move project into this repo ✅. **research-brief** + **video-package** skills ✅ (12 Dec). **Video 1 research brief** ✅ draft (12 Dec, `research/briefs/iso42001-vs-aigp-vs-nist-ai-rmf.md`). Topic scans for the Video 2 slot (D29). | `setup.ps1` ✅. Gear arrives 12 Dec — quick mic test. Video 1 locked ✅ (D29). **Choose Video 2 by Mon 14 Dec** (D29). Commit the new skills. |
+| **Week 2 (14–20 Dec): setup & practice** | Help with installs/errors | Work time: AIGP Domain I. Evenings: install Blackmagic Camera + Herk Edit Kit; read and verify the Video 1 brief (~1h) and **pass the three-follow-up test by Wed 16 Dec**; voice memo for Video 1. Weekend: **5–10 throwaway practice takes**, teleprompter test, **PiP test edit**. **Sun 20 Dec: go / slip decision** (D27). |
 | **Week 3 (21–27 Dec): make Video 1** | Video 2 research brief | video-package → script, cheat-sheet, artifact; rehearse; **record in segments by Wed 23 Dec**. Channel banner/about, LinkedIn refresh, newsletter set-up. |
 | **Week 4 (28–31 Dec): ship** | Video 3 research brief | Edit, thumbnail, title/description; **schedule for 1 Jan by 31 Dec**. |
 | **1–8 Jan** | — | Video 1 live (soft launch). **LinkedIn announcement Mon 4 Jan**. Record Video 2 for 15 Jan. |
 
-**Slip rule (D24):** if Video 1 isn't finished to standard by 30 Dec, it publishes **Fri 8 Jan** and the biweekly schedule shifts by one week.
+**Slip rule (D24) + checkpoints (D27):** the go / slip decision is made on **Sun 20 Dec**. If Video 1 can't be recorded to standard by 23 Dec, it publishes **Fri 8 Jan** and the biweekly schedule shifts by one week.
 
 ## Key dates
 - **1 January 2027:** first video (or 8 Jan under the slip rule). Season 1 publishes every other Friday: 1, 15, 29 Jan; 12, 26 Feb; 12, 26 Mar.
@@ -71,15 +71,16 @@ Rule: the persona is a **decision filter, not a fence**.
 - **2 Dec 2027:** EU AI Act high-risk obligations (stand-alone, Annex III) apply. **2 Aug 2028:** high-risk AI embedded in products (Annex I).
 
 ## Open questions
-- [ ] **Confirm strategy v1.0** (`strategy/strategy-2027.md`) — my review in progress, especially Season 1 topics.
+- [ ] **Choose the Video 2 topic by Mon 14 Dec** (D29). Confirm the rest of strategy v1.0 (`strategy/strategy-2027.md`) when ready.
+- [ ] Verify the Video 1 brief and pass the three-follow-up test by Wed 16 Dec (D27).
 - [ ] Claim LinkedIn custom URL to match.
 - [ ] Verify the editing kit can produce the PiP layout (Week 2 test).
 - [ ] Push this repo to a **private** GitHub repo once the local version is settled (D25).
-- [ ] Retire the Claude Project to a pointer note once the repo is in use (D25).
+- [ ] Claude Project: pointer note added ✅ (11 Dec). **Still to do (me): change the Project's custom instructions to point to this repo.**
 - [ ] Buy the ISO/IEC 42001 standard text — yes/no (can wait until H2 2027).
 
 ## Status
-- 11 Dec 2026: gear ordered, arriving 12 Dec. Project moved into this local repo (D25, D26). Next: skills + Video 1 brief into the repo.
+- 12 Dec 2026: repo set up and checked in Claude Code and Antigravity. Skills v1 written (`research-brief`, `video-package` + channel voice). Video 1 locked and its brief drafted (note: NIST released a draft successor to the AI RMF on 9 Dec — covered in the brief). Next: verify brief; choose Video 2 (D29).
 - Production: nothing recorded yet.
 
 ## History
@@ -90,3 +91,4 @@ Rule: the persona is a **decision filter, not a fence**.
 - 8 Dec: content pipeline revised — research-first option, scripts in my voice, PiP format.
 - 9 Dec: recording phone confirmed; gear final.
 - 11 Dec: launch plan + slip rule; project moved from Claude Project to this repo.
+- 12 Dec: repo verified in Claude Code + Antigravity; skills v1; launch checkpoints (D27); YouTube skill packs decision (D28); Video 1 locked + brief drafted; Video 2 slot open (D29).

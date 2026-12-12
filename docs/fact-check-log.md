@@ -26,12 +26,20 @@ Channel rule: **primary sources, zero hype** — this applies to our own plannin
 | Gemini CLI reads `GEMINI.md` by default; `context.fileName` in `.gemini/settings.json` can point it at `AGENTS.md`. Gemini CLI discovers workspace skills in `.gemini/skills/` or `.agents/skills/` (skills marked experimental) | geminicli.com docs | 11 Dec 2026 |
 | Claude Code (v2.1.277+, Sept 2026) reads `AGENTS.md` natively when no `CLAUDE.md` exists; if both exist it reads `CLAUDE.md` only, so `CLAUDE.md` imports it with `@AGENTS.md` | Claude Code memory docs (via eesel.ai, apidog summaries) | 11 Dec 2026 |
 | Antigravity loads `AGENTS.md` and `GEMINI.md` as always-on rules and discovers workspace skills in `.agents/skills/<name>/SKILL.md` | antigravity.google docs (rules, customization discovery) | 11 Dec 2026 |
+| ISO/IEC 42001:2023 edition 1, published 18 Dec 2023; no amendments listed; scope: requirements for an AI management system for organisations developing, providing or using AI | iso.org/standard/42001 | 12 Dec 2026 |
+| ISO/IEC 42006:2025 (July 2025) sets requirements for bodies certifying AIMS against ISO/IEC 42001; UKAS runs AIMS accreditation | iso.org/standard/42006; ukas.com AIMS page | 12 Dec 2026 |
+| NIST released a **draft "Super Intelligence Risk Management Framework 2.0"** on 9 Dec 2026 — successor to AI RMF 1.0, backward-compatible, same four functions and 72 subcategories; comments to 8 Feb 2027; follows US EO 14434 (29 Sep 2026) | nist.gov news release (node 1914251) | 12 Dec 2026 |
+| NIST publishes an official crosswalk from AI RMF to ISO/IEC 42001 (FDIS) | airc.nist.gov crosswalk PDF | 12 Dec 2026 |
+| European Commission: ISO/IEC 42001's goals and definitions are not aligned with the AI Act's required quality management system; harmonised standards by CEN-CENELEC JTC 21 (first expected 2026); prEN 18286 entered public enquiry 30 Oct 2025 | digital-strategy.ec.europa.eu FAQ + standardisation page | 12 Dec 2026 |
 
 ## Conflicting / unconfirmed
 - AIGP exam length: IAPP store/handbook say 2.75 hours; the 2026 IAPP study guide says three hours. Follow the Pearson VUE booking.
 - AIGP study hours: IAPP guidance suggests at least ~30 hours; one prep site suggests 100–140 hours without a privacy/compliance background (not an IAPP figure).
 - IAPP individual professional membership USD295/year — from a third-party summary citing the IAPP store; confirm on iapp.org before buying.
 - Phone tripod prices (~£20–£30) not checked.
+- Status of AI Act harmonised standards / prEN 18286 at Dec 2026 — not confirmed.
+- "There is no NIST AI RMF certification" — consistent with its voluntary status, but no explicit NIST statement found yet.
+- Some 2026 secondary sources still state EU AI Act Annex III obligations became enforceable on 2 Aug 2026 — superseded by the Digital Omnibus (2 Dec 2027).
 - Whether Claude Code reads `.agents/skills/` directly — not confirmed; we link `.claude/skills` to it instead (`setup.ps1`).
 
 ## Unverified — do NOT use on camera without checking

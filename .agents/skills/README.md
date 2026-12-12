@@ -8,5 +8,5 @@ Skills in the open Agent Skills format: one folder per skill, each with a `SKILL
 
 | Skill | Status | Purpose |
 |---|---|---|
-| `research-brief/` | To be written (Dec 2026) | Topic → verified research brief in `research/briefs/` |
-| `video-package/` | To be written (Dec 2026) | Brief and/or /teach workspace + voice memo → packaging, script, cheat-sheet, artifact outline in `videos/` |
+| `research-brief/` | v1 (12 Dec 2026) | Topic → verified research brief in `research/briefs/` |
+| `video-package/` | v1 (12 Dec 2026) — includes `references/channel-voice.md` | Brief and/or /teach workspace + voice memo → packaging, script, cheat-sheet, artifact outline in `videos/` |
