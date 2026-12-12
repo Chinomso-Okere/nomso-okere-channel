@@ -35,12 +35,12 @@ Plus a channel-voice reference (tone, banned hype phrases, "not legal advice") a
 - Build videos: mostly screen recording + voice, with PiP optional.
 
 ## Editing
-- **Herk Edit Kit** (github.com/nateherkai/herk-edit-kit, MIT, built on HyperFrames): transcript-driven cuts, mistake review before removal, captions, motion graphics. Needs Node 22+, Git, FFmpeg/ffprobe, Chrome/Chromium. Install it **outside this repo** (it's a separate tool). Use as-is first; adapt its brand files to my colours/fonts.
+- **Herk Edit Kit** (github.com/nateherkai/herk-edit-kit, MIT, built on HyperFrames): transcript-driven cuts, mistake review before removal, captions, motion graphics. Needs Node 22+, Git, FFmpeg/ffprobe, Chrome/Chromium. Install it **outside this repo** (it's a separate tool). Use as-is first; adapt its brand files to my colours/fonts. (Take concepts from Nick Saraev's Claude Code editing course, `5C_l4yBFeq8`, without building a custom editor pre-launch — D35.)
 - Alternative: **video-use** (browser-use/video-use) — needs an ElevenLabs API key (small running cost).
 - Always approve the cut list before rendering. Keep `docs/editing-lessons.md` with rules learned.
-- Calibrate silence-trim settings on my own test clip.
+- Calibrate silence-trim settings on my own 60–90s test clip first; confirm phone footage constant frame rate (25fps) and OBS audio sync.
 - Fake second camera angle: record 4K, export 1080p, punch-in ~115–120% on key points (full-frame sections).
-- Visual style: calm, editorial whiteboard; no bouncy captions or flashy transitions; keep bottom 20% of frame clear.
+- Visual style: calm, editorial whiteboard; lean on progressive HTML diagrams and citation cards rather than heavy bespoke motion graphics; no bouncy captions or flashy transitions; keep bottom 20% of frame clear.
 
 ## Repurposing (per long-form video)
 - LinkedIn: 2–3 text posts + a carousel from the cheat-sheet
@@ -87,5 +87,7 @@ Cadence: **one long-form video every 2 weeks** (D12). Research/learning runs **3
 - Video 1 will realistically take 15–25 hours; ~9–10 hours/video is a target for around Video 5.
 - Keep 2–3 topics researched ahead; check analytics once a week (Sunday).
 
-## Reference videos for style (verify links before use)
-Nate Herk (editing workflow), Data with Baraa (progressive diagram building), Jeff Su (calm framing for business viewers), ByteByteGo (consistent visual grammar), IBM Technology (unhurried whiteboard pacing, AI security). Save screenshots into `docs/style-refs/` — AI tools can't watch YouTube links.
+## Reference videos for style (D35 — references only; verify links before use)
+These are **reference patterns only** — in practice, lean on 1–2 and make the style my own, always ending in AI governance/assurance rather than generic AppSec or pure dev benchmarks. Save screenshots into `docs/style-refs/` — AI tools can't watch YouTube links.
+- **Visual/pacing:** Nate Herk (editing workflow), Data with Baraa (progressive diagram building), Jeff Su (calm framing for business viewers), ByteByteGo (consistent visual grammar), IBM Technology (unhurried whiteboard pacing, AI security).
+- **Explainer/architecture patterns:** Sean Chen (`072eNztI06k`, whiteboard mechanics + controlled comparison), Rob Shocks (`TpQQXLCioDg`, failure-mode walkthrough + defensive tool stack), Manan Vora (security trust boundaries), Prabh Nair (NIST/ISO mapped to architecture), Cole Medin (split diagram + live trace).

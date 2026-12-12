@@ -11,13 +11,13 @@ Turn one video topic into a single, verified brief: scattered official material 
 - **Topic / working title** (required). Usually from the Season table in `strategy/strategy-2027.md` §4.
 - **Video number + slug** (optional, e.g. `0001-iso42001-vs-aigp-vs-nist`).
 - **Route** (A research-first, default; B learn-first). In Route B, also read `learning/ai-governance/RESOURCES.md` and the latest files in `learning/ai-governance/learning-records/`.
-- **Viewer** — one of the two joint main audiences in `strategy/strategy-2027.md` §2: approver (professional newly handed AI governance) or builder (building with AI tools, often not a developer). Default: builder for build videos, approver otherwise.
+- **Viewer** — the unified technical-governance lens in `strategy/strategy-2027.md` §2 (approvers and responsible AI builders). Note which angle leads (approver-led or builder-led), and ensure the brief crosses from mechanics/testing into governance accountability.
 
 ## Quick mode: topic scan (use before committing to a topic)
 When asked to **scan**, **check** or **compare** candidate topics (not write a full brief), produce a one-page scan per topic instead of a brief — about 20–30 minutes of research each:
 - **Current state:** what's settled, what's moving, key dates (Tier 1 sources only, cited).
 - **Volatility:** low / medium / high — how likely is the video to be outdated within 3 months?
-- **Viewer fit:** which joint main audience does it serve (approver or builder)? What would they do after watching?
+- **Viewer fit:** how does it serve the unified technical-governance lens (both approvers and builders)? What would they test, build, or decide after watching?
 - **Can Nomso stand behind it in 3 weeks?** Route A or B, and why.
 - **Angle options:** 2–3 possible angles, with a recommended one.
 - **Verdict:** go now / go later (when) / drop.

@@ -1,7 +1,7 @@
 # 2027 Strategy — Nomso Okere
 
 _"AI governance, implemented."_
-_Version 1.1 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 12 Dec 2026: build-led (D30–D33) · next review: end of Season 1 (early April 2027)._
+_Version 1.2 (pending my confirmation — D17, updated D34–D36) · drafted 6 Dec 2026 · updated 12 Dec 2026: Direction B — AI Assurance & Evals (D34–D36) · next review: end of Season 1 (early April 2027)._
 
 **What this document is:** the one place I reopen when I'm unsure what to do, or whether to carry on. It answers: what am I doing, for whom, and how will I know it's working?
 **What it isn't:** a content calendar, scripts or production details (see `docs/production-system.md`), or a revenue plan.
@@ -12,11 +12,11 @@ _Version 1.1 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 
 
 **Direction (fixed for 2027):** I'm becoming the AI governance practitioner who shows how it actually gets implemented — from the official source to working controls — for the people who have to do it.
 
-**The test for every video, in one sentence:**
-> I build AI systems, test how they fail, and show how to govern them, using official sources.
+**The test for every video, in one sentence (D34):**
+> I build or run real AI workflows, try to break them with recognised evals, and show the exact controls and audit evidence needed to govern them — using official sources.
 
 **Positioning statement:**
-> For people who have to build or approve AI at work, I build real AI systems and show how to test, control and govern them — from the official source to working controls and templates you can use on Monday. Unlike law-firm briefings and certification courses, I build it on screen. Unlike most AI build channels, I show where it fails and what the rules say. From a business analyst and published AI researcher, not a software developer.
+> For technical governance practitioners and responsible AI builders, I build and test real AI systems on screen — using recognised evaluation tools (`Promptfoo`, UK AISI `Inspect`, OWASP lists) — and translate failure logs into working controls, risk registers, and audit evidence grounded in official sources (NIST AI RMF, ISO/IEC 42001, EU AI Act, and UK ICO/assurance). Unlike law-firm briefings and certification courses, I test real systems. Unlike most AI build or AppSec channels, I cross from code failure modes into governance accountability. From a business analyst and published AI evaluation researcher, not a lawyer or career commentator.
 
 **Why I'm credible (proof points):**
 - 6+ years as a business analyst: requirements → controls, process maps → AI lifecycle, stakeholder sign-off → governance forums.
@@ -30,6 +30,8 @@ _Version 1.1 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 
 
 ## 2. Audience
 
+**Core lens (D34):** Treat **approvers** and **builders** as one overlapping technical-governance audience per video rather than alternating between two disconnected channels. Every video walks the same bridge: *how the system works → where it fails → what eval/control proves it → what the official rules require.*
+
 | Tier | Who | Role |
 |---|---|---|
 | **Joint main: approvers** | Professionals newly handed AI governance responsibility: privacy, risk, compliance, operations, BAs, PMs | Learn what to ask for, check and sign off |
@@ -37,7 +39,7 @@ _Version 1.1 (pending my confirmation — D17) · drafted 6 Dec 2026 · updated 
 | Secondary | People moving into an AI governance career | Served by watching the work being done. No career-advice videos planned |
 | Not for | Hype seekers, people wanting legal advice, exam crammers | — |
 
-**Filter, not a fence:** every video must be useful to at least one joint main audience and understandable to both.
+**Filter, not a fence:** every video must cross from mechanics or testing into governance accountability — never pure AppSec or generic coding tutorials without the risk/control payoff, and never dry framework theory disconnected from real systems.
 
 **What builders are struggling with:** "it works, but is it safe to use?" — data leaks, prompt injection, untested outputs, and no idea which rules apply.
 
@@ -67,18 +69,19 @@ Order of payoff: **career → consulting readiness → products → ad income.**
 
 ## 4. Content strategy
 
-### Pillars (D30)
-1. **Build and test it (at least half)** — build AI systems and governance tools with Claude Code and open-source models; try to break them, evaluate them, add controls.
-2. **Explain from the source (~30%)** — laws, standards and frameworks in plain English, every claim cited.
-3. **Do it at work (~20%)** — practical how-tos: first 30 days, policies, vendor checks, governance forums. Later: anonymised case studies.
+### Pillars (D30, D34)
+1. **Build, break & prove it (at least half)** — build or run fictional AI systems with Claude Code and open-source models; stress-test them with recognised tools (`Promptfoo`, UK AISI `Inspect`, OWASP lists); turn test failures into working controls and audit evidence.
+2. **Architecture-to-risk & failure-mode explainers (~30%)** — plain-English breakdowns of how AI systems work (memory, RAG, agents), how they fail safety/compliance checks, and what official sources (NIST, ISO 42001, EU AI Act, UK ICO) actually require, every claim cited.
+3. **Governance in practice (~20%)** — practical approval packs, risk registers, vendor checks, and Monday starter artifacts grounded in the systems tested. Later: anonymised case studies.
 
-**Lead with a problem people recognise; make governance the payoff.** "I built an AI hiring assistant, then tried to break it" — not "Applying NIST to an AI system". Never Claude Code for its own sake, tool reviews, or making money with AI.
+**Package with searchable problems, deliver Direction B inside.** Use search/browse hooks viewers actually click (*"I built an AI hiring tool — then tried to break it"*, *"7 ways AI apps fail safety & governance checks"*, *"Is my AI high-risk?"*) — never dry academic titles, Claude Code hype, tool reviews, or "make money with AI".
 
 ### Formats
-- **Explainer** (10–14 min): source-grounded, one clear outcome.
-- **Build** (12–18 min): screen-led, ends with a working artifact. The default format.
-- **Walkthrough** (8–12 min): a realistic scenario taken step by step.
+- **Explainer** (10–14 min): progressive whiteboard/diagram mechanics or failure-mode + tool-stack walkthrough, ending in governance controls.
+- **Build & Eval** (12–18 min): screen-led, runs a concrete system + eval/red-team test, ends with a working artifact or evidence pack. The default format.
+- **Walkthrough** (8–12 min): a realistic classification, evidence-mapping, or sign-off scenario taken step by step.
 - **Look (D23):** full-frame hook/intro/close; body with me in a side picture-in-picture box and visuals filling the frame.
+- **Reference patterns (D35 — inspiration only):** external channels (e.g. Sean Chen, Rob Shocks, Manan Vora, Prabh Nair, Cole Medin, Nate Herk, Data with Baraa, Jeff Su, ByteByteGo, IBM Technology) are styling/structural references only. In practice, lean on 1–2 patterns and make the delivery my own — favouring progressive HTML diagrams and real test transcripts over heavy bespoke animation.
 
 ### Rules
 - Every video ships an **artifact** (template, checklist, register, decision tree, mapping).
@@ -92,23 +95,23 @@ Order of payoff: **career → consulting readiness → products → ad income.**
 ### 12-month topic map
 Season 1 covers AIGP **Domains I–II** (foundations; laws, standards and frameworks), with early build videos touching III–IV. Season 2 follows **Domains III–IV** (governing development; governing deployment and use). Season 3 follows ISO/IEC 42001. Season 4 follows the EU AI Act high-risk deadline.
 
-**Season 1 (Jan–Mar) — "Build it, break it, govern it"** _(publish Fridays, every 2 weeks; D32)_
-Season system: **an AI hiring assistant that screens CVs**, for a fictional company, using made-up CVs.
+**Season 1 (Jan–Mar) — "Build it, break it, prove it"** _(publish Fridays, every 2 weeks; D36)_
+Season system: **an AI hiring assistant that screens CVs**, for a fictional company, using made-up CVs (kept intentionally lean — one core Python pipeline reused across Videos 3–7).
 | # | Date | Working title | Pillar | Artifact | AIGP link |
 |---|---|---|---|---|---|
-| 1 | 1 Jan | ISO 42001 vs AIGP vs NIST AI RMF: which actually matters for your organisation? _(locked, D29)_ | Explain | "Which framework applies?" comparison sheet | II.D |
-| 2 | 15 Jan | I built an AI inventory and risk register with Claude Code | Build | Inventory + risk register template | I.C |
-| 3 | 29 Jan | You've just been handed AI governance: your first 30 days | Do it at work | 30-day starter plan | I.B |
-| 4 | 12 Feb | I built an AI hiring assistant, then tried to break it | Build | "Try to break it" test checklist | Domain III |
-| 5 | 26 Feb | Can you trust it? How to test an AI system | Build | AI evaluation plan template | Domain III |
-| 6 | 12 Mar | Is my AI high-risk? Checking it against the EU AI Act (with the current dates) | Explain | Classification decision tree + dates | II.C / IV.A |
-| 7 | 26 Mar | Adding controls: would a regulated company approve my AI? | Build | Approval evidence checklist | Domains III–IV |
+| 1 | 1 Jan | ISO 42001 vs AIGP vs NIST AI RMF: which actually matters for your organisation? _(locked, D29; close reframed for Direction B)_ | Explain | "Which framework applies?" comparison sheet | II.D |
+| 2 | 15 Jan | I built an AI inventory and risk register with Claude Code | Build & Eval | Inventory + risk register template | I.C |
+| 3 | 29 Jan | I built an AI hiring assistant — then tried to break it | Build & Eval | "Try to break it" failure checklist (OWASP) | Domain III |
+| 4 | 12 Feb | Testing an AI system properly: Promptfoo & UK AISI Inspect in practice | Build & Eval | AI evaluation & red-team plan template | Domain III |
+| 5 | 26 Feb | From red-team logs to governance controls (NIST Measure & Manage) | Build & Eval | Eval-to-control mapping & risk log | I.C / Domain III |
+| 6 | 12 Mar | Is my AI high-risk? Checking it against the EU AI Act & UK ADM rules | Explain | Classification decision tree + UK/EU dates | II.C / IV.A |
+| 7 | 26 Mar | Would a regulated company approve my AI? Controls & the 30-day evidence pack | Build & Eval / Practice | Approval evidence pack + 30-day starter checklist | I.B / Domains III–IV |
 
-**Swap rule:** if the inventory tool isn't working by **Sun 3 Jan**, swap Videos 2 and 3.
+**Swap rule:** if the inventory tool isn't working by **Sun 3 Jan**, swap Video 2 with the standalone fallback **"You've just been handed AI governance: your first 30 days"** (scan already drafted) and run the inventory build later or fold it into Video 5.
 Slip rule: if a cycle slips, **drop a video rather than cram.** Five good videos beat seven rushed ones. (Launch slip rule: D24.)
 
 **Season 2 (Apr–Jun) — "Governing AI in practice"** _(outline)_
-New season system: **an AI agent**, its risks and its controls · assessing someone else's open-source project against NIST AI RMF and the EU AI Act · human oversight that actually works · monitoring after go-live · GDPR and AI: DPIA → AI impact assessment mapping (moved from Season 1) · an AI use policy people will follow (moved from Season 1) · buying AI: vendor due diligence.
+New season system: **an AI agent**, its memory/tool-use mechanics, privacy/retention risks, and controls · assessing someone else's open-source project against NIST AI RMF, UK ICO/assurance, and EU AI Act readiness · 7 ways AI apps fail safety & governance checks (and free tools that catch them) · human oversight that actually works · monitoring after go-live · GDPR and AI: DPIA → AI impact assessment mapping · an AI use policy people will follow · buying AI: vendor due diligence.
 
 **Season 3 (Jul–Sep) — "Implementing ISO/IEC 42001"** _(outline)_
 What an AI management system really is · scoping it · building the risk process · controls and the Statement of Applicability · internal audit readiness · build: one control mapping across ISO 42001, NIST AI RMF and the EU AI Act.
@@ -190,7 +193,7 @@ What may change when: **direction** — not in 2027 · **strategy** (audience, p
 
 ## 9. Guardrails
 
-- **Civil Service:** channel and newsletter declared to HMRC before launch; paid work only with approval. Never discuss HMRC/DWP systems, cases, data or internal AI use. Take care commenting on UK government policy. Personal devices and accounts only; no channel work in work time.
+- **Civil Service:** channel and newsletter declared to HMRC before launch; paid work only with approval. Never discuss HMRC/DWP systems, cases, data or internal AI use. Keep commentary on UK regulators and government bodies (ICO, UK AISI, DSIT) strictly factual and practical under the Civil Service Code — no political opinion. Personal devices and accounts only; no channel work in work time.
 - **Sources:** primary sources first; every claim cited; regulatory facts rechecked before filming; corrections pinned publicly when needed.
 - **Licensed material:** no IAPP training content (or other paid course material) reproduced in videos or sources. ISO text summarised in my own words, never shown.
 - **Honesty:** practitioner learning in public; not legal advice; credentials and papers stated exactly.
@@ -204,7 +207,7 @@ What may change when: **direction** — not in 2027 · **strategy** (audience, p
 | Risk | Early warning | Response |
 |---|---|---|
 | Burnout | Using the Wednesday buffer every week; dreading the weekend | Drop to 5 videos that season; simplify edits |
-| Builds overrun | Still coding in recording week | Cut the build, not the testing; show a smaller working version; use the swap rule |
+| Builds overrun | Still coding in recording week; API/eval suites bloated | Keep one tiny system per season (`D31`), cap eval/red-team test sets (`numTests: 5`, small synthetic CVs), alternate heavy eval episodes with control-mapping walkthroughs, and use the swap rule |
 | Slow growth | Flat impressions after 6+ videos | Follow the review rules; improve titles/thumbnails first |
 | Public factual mistake | Correction in comments | Pin a correction, fix the artifact, thank the person — it builds trust |
 | Conflict with work | Any concern raised by HMRC | Pause and resolve before publishing anything further |

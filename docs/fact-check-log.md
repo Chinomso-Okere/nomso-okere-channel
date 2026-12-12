@@ -43,13 +43,15 @@ Channel rule: **primary sources, zero hype** — this applies to our own plannin
 | NIST AI RMF 1.0 says its Core actions are not a checklist | NIST AI 100-1, section 5 | 12 Dec 2026 |
 | Inspect: open-source LLM evaluation framework from the UK AI Security Institute and Meridian Labs | inspect.aisi.org.uk | 12 Dec 2026 |
 | OWASP publishes a Top 10 for LLM Applications 2026 and a separate Top 10 for Agentic Applications for 2026 | genai.owasp.org | 12 Dec 2026 |
+| Promptfoo: open-source LLM evaluation and automated red-teaming CLI/YAML tool (tracks token usage/cost; local/self-hosted execution available) | promptfoo.dev | 12 Dec 2026 |
 
 ## Conflicting / unconfirmed
 - AIGP exam length: IAPP store/handbook say 2.75 hours; the 2026 IAPP study guide says three hours. Follow the Pearson VUE booking.
 - AIGP study hours: IAPP guidance suggests at least ~30 hours; one prep site suggests 100–140 hours without a privacy/compliance background (not an IAPP figure).
 - IAPP individual professional membership USD295/year — from a third-party summary citing the IAPP store; confirm on iapp.org before buying.
 - Phone tripod prices (~£20–£30) not checked.
-- ICO final automated decision-making guidance (9 Dec 2026) and statutory AI code consultation (spring 2027) — seen in search extracts from ico.org.uk only; site was down for maintenance on 12 Dec. Open the pages before use.
+- ICO final automated decision-making guidance (9 Dec 2026 — reported in search extracts as covering Data (Use and Access) Act Articles 22A–22D and a 3-question scope test) and statutory AI/ADM code consultation (spring 2027) — seen in search extracts from ico.org.uk only; site was down for maintenance on 12 Dec. Open the primary pages directly before use.
+- HyperFrames (Apache 2.0) vs Remotion (source-available commercial licence, reported free for individuals / small teams up to 3 people) — verify exact current licence terms on their repos before any commercial/team expansion.
 - "There is no NIST AI RMF certification" — consistent with its voluntary status, but no explicit NIST statement found yet.
 - Some 2026 secondary sources still state EU AI Act Annex III obligations became enforceable on 2 Aug 2026 — superseded by the Digital Omnibus (2 Dec 2027).
 - Whether Claude Code reads `.agents/skills/` directly — not confirmed; we link `.claude/skills` to it instead (`setup.ps1`).

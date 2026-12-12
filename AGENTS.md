@@ -40,9 +40,10 @@ Then read whatever in `docs/` is relevant to the task. For background on how the
 | `archive/` | Superseded docs and the original Gemini conversation |
 
 ## Content rules (apply to every brief, script and artifact)
-- **Build-led (D30):** at least half of videos are builds. Test for every video: "I build AI systems, test how they fail, and show how to govern them, using official sources." Claude Code is the tool, never the topic.
-- **Audience filter:** every video must be useful to at least one joint main audience and understandable to both: (1) **approvers** — professionals newly handed AI governance (privacy, risk, compliance, ops, BA, PM); (2) **builders** — people building with AI tools, including non-developers. Secondary: people moving into AI governance careers. Not for hype seekers or people wanting legal advice. Don't propose career-advice videos.
+- **Build-led AI Assurance & Evals (D30, D34):** at least half of videos are builds/evals. Test for every video: "I build or run real AI workflows, try to break them with recognised evals, and show the exact controls and audit evidence needed to govern them — using official sources." Claude Code is the tool, never the topic.
+- **Audience filter (D34):** treat **approvers** (privacy, risk, compliance, ops, BA, PM) and **builders** (people building with AI tools, including non-developers) as one overlapping technical-governance lens per video — every video must cross from mechanics or testing into governance accountability (never pure AppSec or dev benchmarks without risk/control payoff). Secondary: people moving into AI governance/assurance careers. Not for hype seekers or people wanting legal advice. Don't propose career-advice videos.
 - **Build claims (D33):** say what was tested, for which risks, in which use. Never "safe", "compliant" or "NIST certified". Fictional companies and made-up data only. For other people's projects: check the licence, test only our own copy, report security flaws privately first.
+- **Reference patterns (D35):** creator styles listed in `docs/production-system.md` are references only — lean on 1–2 and make them Nomso's own.
 - **Cite everything:** every factual or regulatory claim in a brief or script carries a source and section. If you can't source it, cut it or mark it `[UNVERIFIED]`.
 - **Scripts are written in my voice** for speaking (short sentences, one idea per line), segmented for recording. Use my voice-memo transcript when provided.
 - **Practitioner framing, not exam prep.** The AIGP Body of Knowledge is a coverage map, not a title source.
@@ -50,7 +51,7 @@ Then read whatever in `docs/` is relevant to the task. For background on how the
 - Governance content is **education, not legal advice** — say so where relevant.
 
 ## Hard guardrails
-- **Civil Service:** I am a UK civil servant (HMRC). Never include anything about HMRC/DWP systems, cases, data or internal AI use. Take care with commentary on UK government policy. No channel work on work devices or accounts.
+- **Civil Service:** I am a UK civil servant (HMRC). Never include anything about HMRC/DWP systems, cases, data or internal AI use. Keep commentary on UK regulators and government bodies (ICO, UK AISI, DSIT) strictly factual and practical — no political opinion. No channel work on work devices or accounts.
 - **Licensed material:** never reproduce IAPP training content or any paid course material. **ISO standards are copyrighted** — summarise in our own words, never quote or show their text. EU law and NIST publications can be quoted and summarised with citation.
 - **Never commit:** raw footage or rendered video (large files live outside the repo), secrets/API keys/tokens, personal contact details, anything from IAPP training or HMRC. Check `.gitignore` before adding new file types.
 

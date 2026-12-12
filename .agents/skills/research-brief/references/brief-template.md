@@ -4,7 +4,7 @@
 |---|---|
 | Video | NNNN-<slug> (or "unassigned") |
 | Route | A research-first / B learn-first |
-| Viewer | <approver or builder — see strategy §2> |
+| Viewer | <unified technical-governance lens (note whether approver-led or builder-led) — see strategy §2> |
 | Researched | <date> by <tool/model> |
 | **Status** | **Draft — not yet verified by Nomso** → change to "Verified by Nomso (<date>)" once section 11 is done |
 
