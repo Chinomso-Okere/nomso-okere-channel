@@ -25,7 +25,7 @@ Related: [strategy-2027.md](strategy-2027.md) (clean strategy) · [decisions.md]
 3. **Edit dry run (`0000-edit-test`):** Record a 60–90s clip (using the **"cut that"** spoken retake cue + space around head/shoulders for PiP), run `herk-edit-kit` end-to-end (`transcribe-elevenlabs.mjs` → `cut-silences` → `cut-mistakes` → `nomso-editorial` PiP + audio loudness polish), verify 25fps/audio sync and bottom-20% safe zone, and save settings to `docs/editing-lessons.md`.
 4. **Verify Video 1 brief:** Open the primary links in Section 11 of `research/briefs/7-ways-ai-apps-fail-safety-governance.md`, mark it `Verified by Nomso (<date>)`, and record a 5–10 min voice memo explaining the 7 points in your own words.
 5. **Package, film & ship Video 1:** Run `video-package` → rehearse → film in short segments → edit → publish when ready.
-6. **Housekeeping before launch:** Ensure HMRC outside-interests declaration is in place; claim matching LinkedIn custom URL; push this repo to a private GitHub repo (`D25`) when convenient.
+6. **Housekeeping before launch:** Ensure HMRC outside-interests declaration is in place; claim matching LinkedIn custom URL; private GitHub repo is live (`D25`, pushed 13 Dec 2026).
 
 ## Open Decisions (Whenever Ready)
 - [ ] Pick 2–4 inspiration channels and lock the `03-nomso-editorial` style & 6–8 core cards in `herk-edit-kit` (`D40`).
