@@ -30,5 +30,5 @@ Related: [strategy-2027.md](strategy-2027.md) (clean strategy) · [decisions.md]
 ## Open Decisions (Whenever Ready)
 - [ ] Pick 2–4 inspiration channels and lock the `03-nomso-editorial` style & 6–8 core cards in `herk-edit-kit` (`D40`).
 - [ ] Decide where Video 2+ build code will live (recommended: a separate repo outside this one).
-- [ ] Verify live `ico.org.uk` ADM (9 Dec 2026) & AI guidance pages directly before filming Video 1 (`F11`/`F12`).
+- [x] Live ICO and OWASP pages checked 13 Dec 2026 and brief updated (`F1`–`F3`, `F11`, `F12`); Nomso still needs to read the Section 11 links and sign off.
 - [ ] Confirm you are happy with `strategy-2027.md` v2.0 (`D37`).
