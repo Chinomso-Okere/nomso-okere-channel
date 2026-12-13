@@ -29,7 +29,7 @@ In Route B, the brief starts from the sources /teach already vetted, adds the la
 ## Scripts (D20)
 - **Voice memo first:** talk the topic through for 5–10 minutes as if to a colleague → transcribe → video-package tightens it into a script that keeps my phrasing.
 - **Written for speaking:** short sentences, one idea per line, line breaks as pauses.
-- **Record in segments:** one section at a time, 30–90 second takes; the editing kit removes mistakes.
+- **Record in segments:** one section at a time, 30–90 second takes; the editing kit removes mistakes. When stumbling on a line, say **"cut that"**, pause, then repeat the whole line cleanly (`D38`) so mistake detection finds the retake accurately.
 - **Staged plan:** Videos 1–5 fully scripted · Videos 6–10 scripted hook/intro/close/transitions + bullets for explanations · then bullets wherever I'm ready.
 - **Teleprompter:** start free — script in a narrow column on the laptop just under the phone lens; buy a phone teleprompter only if test clips show obvious off-lens reading.
 - **Rehearse:** read aloud twice; rewrite any line I stumble on.

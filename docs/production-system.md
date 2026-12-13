@@ -35,10 +35,13 @@ Plus a channel-voice reference (tone, banned hype phrases, "not legal advice") a
 - Build videos: mostly screen recording + voice, with PiP optional.
 
 ## Editing
-- **Herk Edit Kit** (github.com/nateherkai/herk-edit-kit, MIT, built on HyperFrames): transcript-driven cuts, mistake review before removal, captions, motion graphics. Needs Node 22+, Git, FFmpeg/ffprobe, Chrome/Chromium. Install it **outside this repo** (it's a separate tool). Use as-is first; adapt its brand files to my colours/fonts. (Take concepts from Nick Saraev's Claude Code editing course, `5C_l4yBFeq8`, without building a custom editor pre-launch — D35.)
-- Alternative: **video-use** (browser-use/video-use) — needs an ElevenLabs API key (small running cost).
-- Always approve the cut list before rendering. Keep `docs/editing-lessons.md` with rules learned.
-- Calibrate silence-trim settings on my own 60–90s test clip first; confirm phone footage constant frame rate (25fps) and OBS audio sync.
+- **Herk Edit Kit** (`github.com/nateherkai/herk-edit-kit`, MIT, built on HyperFrames `0.7.109`): installed outside this repo at `C:\Users\okere\AI_ENGINEERING_PROJECTS\herk-edit-kit` (`Node v24.22.1`, `FFmpeg/ffprobe 9.1`, `Chrome Headless Shell` ready; `npm test` 11/11 passing). **Keep pinned to `hyperframes@0.7.109` (`docs/SETUP.md`) — do not upgrade blindly.**
+- **Transcription (`D39`):** Use **ElevenLabs Scribe** (`ELEVENLABS_API_KEY` in `herk-edit-kit\.env`) via `node scripts/transcribe-elevenlabs.mjs` (extracts a local mono 16 kHz MP3 via FFmpeg and uploads audio only); OpenAI `whisper-1` (`OPENAI_API_KEY`) is backup. Skip local `WhisperX` and Modal/Hetzner cloud offloading pre-launch (`D38`).
+- **Cutting & spoken cue (`D38`):** Run `cut-silences` first (`0.55s` pause threshold), then review-gated `cut-mistakes` on the silenced timeline. Use the spoken retake cue (**"cut that"** + pause + repeat the whole line) while recording, and always approve the cut list before rendering. Keep `docs/editing-lessons.md` with rules learned.
+- **Custom brand style (`D40`):** Override `herk-edit-kit`’s dark-canvas/sizzle defaults (`MOTION_PHILOSOPHY.md`) with a custom style pack at `style-library/03-nomso-editorial/` (`new-style.mjs` + `build-registry.mjs`), seeded from 2–4 inspiration channel screenshots in `references/` and our palette (`#F8FAFC`, `#FFFFFF`, `#0F172A`, `#0F766E`, `#B45309`). Prototype 4–6 options in HyperFrames Studio rather than 500, then lock `DESIGN.md`, `tokens.css`, and 6–8 reusable core cards (including `D23` side PiP).
+- Alternative: **video-use** (`browser-use/video-use`) — needs an ElevenLabs API key (small running cost).
+- Calibrate silence-trim settings and gentle FFmpeg audio loudness normalisation on my own 60–90s test clip first (`0000-edit-test`); confirm phone footage constant frame rate (25fps) and OBS (`33.0.3`) audio sync.
+- **Hardware note:** Laptop has an AMD Ryzen 7 5700U (no NVIDIA GPU) and **15.4 GB RAM** (`8.0s` 1080p `draft` demo rendered in `17.5s` with no video/audio tracks). Close heavy browser tabs/apps before running `standard`-quality HyperFrames renders on real footage.
 - Fake second camera angle: record 4K, export 1080p, punch-in ~115–120% on key points (full-frame sections).
 - Visual style: calm, editorial whiteboard; lean on progressive HTML diagrams and citation cards rather than heavy bespoke motion graphics; no bouncy captions or flashy transitions; keep bottom 20% of frame clear.
 
@@ -48,7 +51,7 @@ Plus a channel-voice reference (tone, banned hype phrases, "not legal advice") a
 - YouTube Shorts: 1–2 cuts (discovery)
 - Reels/TikTok: auto-repost only
 
-## Gear — decided kit (D19; arriving 12 Dec 2026)
+## Gear — decided kit (D19; lights pending delivery as of 13 Dec 2026)
 | Item | Pick | Approx. price | Why |
 |---|---|---|---|
 | Camera | **Samsung Galaxy S23 Ultra** (own phone), rear main camera | £0 | USB-C; supported by Blackmagic Camera for Android |
@@ -72,6 +75,6 @@ Room tips: face the light; soft furnishings reduce echo; record a 10-second room
 You set the pace — let real experience across your first few videos tell you whether weekly, biweekly, or monthly fits best. Aim for **research-first** (`research-brief` → optional `/teach` only if a concept feels unclear → voice memo → `video-package` → record in short segments → edit → publish/repurpose). Commit the repo at the end of a working session.
 
 ## Reference videos for style (D35 — references only; verify links before use)
-These are **reference patterns only** — in practice, lean on 1–2 and make the style my own, always ending in AI governance/assurance rather than generic AppSec or pure dev benchmarks. Save screenshots into `docs/style-refs/` — AI tools can't watch YouTube links.
+These are **reference patterns only** — in practice, lean on 1–2 and make the style my own, always ending in AI governance/assurance rather than generic AppSec or pure dev benchmarks. Save screenshots into `docs/style-refs/` (or `herk-edit-kit\style-library\03-nomso-editorial\references\`) — AI tools can't watch YouTube links.
 - **Visual/pacing:** Nate Herk (editing workflow), Data with Baraa (progressive diagram building), Jeff Su (calm framing for business viewers), ByteByteGo (consistent visual grammar), IBM Technology (unhurried whiteboard pacing, AI security).
 - **Explainer/architecture patterns:** Sean Chen (`072eNztI06k`, whiteboard mechanics + controlled comparison), Rob Shocks (`TpQQXLCioDg`, failure-mode walkthrough + defensive tool stack), Manan Vora (security trust boundaries), Prabh Nair (NIST/ISO mapped to architecture), Cole Medin (split diagram + live trace).
